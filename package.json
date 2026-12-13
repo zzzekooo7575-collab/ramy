@@ -1,0 +1,9 @@
+{
+  "name": "azhar-fund",
+  "version": "1.0.0",
+  "private": true,
+  "description": "صندوق تعاون طلاب المعاهد الأزهرية",
+  "main": "server.js",
+  "scripts": { "start": "node --no-warnings server.js" },
+  "engines": { "node": ">=22.13" }
+}
